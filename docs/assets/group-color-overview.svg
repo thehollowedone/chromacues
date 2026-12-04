@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="556" viewBox="0 0 850 556" role="img" aria-labelledby="title desc">
+  <title id="title">Eight role colors matched together on a dark panel</title>
+  <desc id="desc">Each mode shows simulated appearance before replacement, the suggested RGB to draw, and simulated appearance afterward. An unchanged suggested hex means that role kept its authored color. Exact values and mode notes follow in the text reference.</desc>
+  <rect width="850" height="556" rx="14" fill="#182232"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#F1F5FA">
+    <text x="15" y="87" text-anchor="start" font-size="17" font-weight="600">Authored</text>
+    <path d="M106 15v524" stroke="#465469"/>
+    <text x="229" y="28" text-anchor="middle" font-size="21" font-weight="600">Protan</text>
+    <text x="229" y="49" text-anchor="middle" font-size="13" fill="#CCD9E7">Red and green</text>
+    <text x="229" y="65" text-anchor="middle" font-size="13" fill="#CCD9E7">Red may appear darker</text>
+    <text x="147" y="90" text-anchor="middle" font-size="15">Before</text>
+    <text x="229" y="90" text-anchor="middle" font-size="15" font-weight="600">Suggested</text>
+    <text x="311" y="90" text-anchor="middle" font-size="15">After</text>
+    <path d="M352 15v524" stroke="#465469"/>
+    <text x="475" y="28" text-anchor="middle" font-size="21" font-weight="600">Deutan</text>
+    <text x="475" y="49" text-anchor="middle" font-size="13" fill="#CCD9E7">Red and green</text>
+    <text x="475" y="65" text-anchor="middle" font-size="13" fill="#CCD9E7">Also compare blue and violet</text>
+    <text x="393" y="90" text-anchor="middle" font-size="15">Before</text>
+    <text x="475" y="90" text-anchor="middle" font-size="15" font-weight="600">Suggested</text>
+    <text x="557" y="90" text-anchor="middle" font-size="15">After</text>
+    <path d="M598 15v524" stroke="#465469"/>
+    <text x="721" y="28" text-anchor="middle" font-size="21" font-weight="600">Tritan</text>
+    <text x="721" y="49" text-anchor="middle" font-size="13" fill="#CCD9E7">Blue and green</text>
+    <text x="721" y="65" text-anchor="middle" font-size="13" fill="#CCD9E7">Also compare yellow and pink</text>
+    <text x="639" y="90" text-anchor="middle" font-size="15">Before</text>
+    <text x="721" y="90" text-anchor="middle" font-size="15" font-weight="600">Suggested</text>
+    <text x="803" y="90" text-anchor="middle" font-size="15">After</text>
+    <path d="M12 101h825" stroke="#37465B"/>
+    <circle cx="25" cy="119" r="9" fill="#FF0000" stroke="#E4EAF1"/>
+    <text x="42" y="124" text-anchor="start" font-size="15">Red</text>
+    <text x="15" y="145" text-anchor="start" font-size="15" font-family="Consolas,monospace">#FF0000</text>
+    <circle cx="147" cy="119" r="10" fill="#6D5F00" stroke="#E4EAF1"/>
+    <text x="147" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#6D5F00</text>
+    <rect x="208" y="110" width="42" height="18" rx="4" fill="#FF3947" stroke="#E4EAF1"/>
+    <text x="229" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FF3947</text>
+    <circle cx="311" cy="119" r="10" fill="#766D46" stroke="#E4EAF1"/>
+    <text x="311" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#766D46</text>
+    <circle cx="393" cy="119" r="10" fill="#A39000" stroke="#E4EAF1"/>
+    <text x="393" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#A39000</text>
+    <rect x="454" y="110" width="42" height="18" rx="4" fill="#FFBF96" stroke="#E4EAF1"/>
+    <text x="475" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FFBF96</text>
+    <circle cx="557" cy="119" r="10" fill="#E0D296" stroke="#E4EAF1"/>
+    <text x="557" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#E0D296</text>
+    <circle cx="639" cy="119" r="10" fill="#FF000F" stroke="#E4EAF1"/>
+    <text x="639" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FF000F</text>
+    <rect x="700" y="110" width="42" height="18" rx="4" fill="#FF3A37" stroke="#E4EAF1"/>
+    <text x="721" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FF3A37</text>
+    <circle cx="803" cy="119" r="10" fill="#FF003C" stroke="#E4EAF1"/>
+    <text x="803" y="145" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FF003C</text>
+    <path d="M12 158h825" stroke="#37465B"/>
+    <circle cx="25" cy="176" r="9" fill="#00A65A" stroke="#E4EAF1"/>
+    <text x="42" y="181" text-anchor="start" font-size="15">Green</text>
+    <text x="15" y="202" text-anchor="start" font-size="15" font-family="Consolas,monospace">#00A65A</text>
+    <circle cx="147" cy="176" r="10" fill="#A69754" stroke="#E4EAF1"/>
+    <text x="147" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#A69754</text>
+    <rect x="208" y="167" width="42" height="18" rx="4" fill="#00C969" stroke="#E4EAF1"/>
+    <text x="229" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00C969</text>
+    <circle cx="311" cy="176" r="10" fill="#C9B761" stroke="#E4EAF1"/>
+    <text x="311" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#C9B761</text>
+    <circle cx="393" cy="176" r="10" fill="#968C5F" stroke="#E4EAF1"/>
+    <text x="393" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#968C5F</text>
+    <rect x="454" y="167" width="42" height="18" rx="4" fill="#66991F" stroke="#E4EAF1"/>
+    <text x="475" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#66991F</text>
+    <circle cx="557" cy="176" r="10" fill="#99892C" stroke="#E4EAF1"/>
+    <text x="557" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#99892C</text>
+    <circle cx="639" cy="176" r="10" fill="#00A494" stroke="#E4EAF1"/>
+    <text x="639" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00A494</text>
+    <rect x="700" y="167" width="42" height="18" rx="4" fill="#00CA69" stroke="#E4EAF1"/>
+    <text x="721" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00CA69</text>
+    <circle cx="803" cy="176" r="10" fill="#00C7B3" stroke="#E4EAF1"/>
+    <text x="803" y="202" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00C7B3</text>
+    <path d="M12 215h825" stroke="#37465B"/>
+    <circle cx="25" cy="233" r="9" fill="#F58220" stroke="#E4EAF1"/>
+    <text x="42" y="238" text-anchor="start" font-size="15">Orange</text>
+    <text x="15" y="259" text-anchor="start" font-size="15" font-family="Consolas,monospace">#F58220</text>
+    <circle cx="147" cy="233" r="10" fill="#A49103" stroke="#E4EAF1"/>
+    <text x="147" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#A49103</text>
+    <rect x="208" y="224" width="42" height="18" rx="4" fill="#F58220" stroke="#E4EAF1"/>
+    <text x="229" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#F58220</text>
+    <circle cx="311" cy="233" r="10" fill="#A49103" stroke="#E4EAF1"/>
+    <text x="311" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#A49103</text>
+    <circle cx="393" cy="233" r="10" fill="#C0AB1E" stroke="#E4EAF1"/>
+    <text x="393" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#C0AB1E</text>
+    <rect x="454" y="224" width="42" height="18" rx="4" fill="#F98628" stroke="#E4EAF1"/>
+    <text x="475" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#F98628</text>
+    <circle cx="557" cy="233" r="10" fill="#C3AF26" stroke="#E4EAF1"/>
+    <text x="557" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#C3AF26</text>
+    <circle cx="639" cy="233" r="10" fill="#FF6870" stroke="#E4EAF1"/>
+    <text x="639" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FF6870</text>
+    <rect x="700" y="224" width="42" height="18" rx="4" fill="#F7A158" stroke="#E4EAF1"/>
+    <text x="721" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#F7A158</text>
+    <circle cx="803" cy="233" r="10" fill="#FF8F90" stroke="#E4EAF1"/>
+    <text x="803" y="259" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FF8F90</text>
+    <path d="M12 272h825" stroke="#37465B"/>
+    <circle cx="25" cy="290" r="9" fill="#FFD447" stroke="#E4EAF1"/>
+    <text x="42" y="295" text-anchor="start" font-size="15">Yellow</text>
+    <text x="15" y="316" text-anchor="start" font-size="15" font-family="Consolas,monospace">#FFD447</text>
+    <circle cx="147" cy="290" r="10" fill="#EBD131" stroke="#E4EAF1"/>
+    <text x="147" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#EBD131</text>
+    <rect x="208" y="281" width="42" height="18" rx="4" fill="#FBE259" stroke="#E4EAF1"/>
+    <text x="229" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FBE259</text>
+    <circle cx="311" cy="290" r="10" fill="#F7DC48" stroke="#E4EAF1"/>
+    <text x="311" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#F7DC48</text>
+    <circle cx="393" cy="290" r="10" fill="#F6DD4F" stroke="#E4EAF1"/>
+    <text x="393" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#F6DD4F</text>
+    <rect x="454" y="281" width="42" height="18" rx="4" fill="#FFEF39" stroke="#E4EAF1"/>
+    <text x="475" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FFEF39</text>
+    <circle cx="557" cy="290" r="10" fill="#FFEF48" stroke="#E4EAF1"/>
+    <text x="557" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FFEF48</text>
+    <circle cx="639" cy="290" r="10" fill="#FFC3B8" stroke="#E4EAF1"/>
+    <text x="639" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FFC3B8</text>
+    <rect x="700" y="281" width="42" height="18" rx="4" fill="#FFD753" stroke="#E4EAF1"/>
+    <text x="721" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FFD753</text>
+    <circle cx="803" cy="290" r="10" fill="#FFC6BC" stroke="#E4EAF1"/>
+    <text x="803" y="316" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#FFC6BC</text>
+    <path d="M12 329h825" stroke="#37465B"/>
+    <circle cx="25" cy="347" r="9" fill="#25C9CE" stroke="#E4EAF1"/>
+    <text x="42" y="352" text-anchor="start" font-size="15">Cyan</text>
+    <text x="15" y="373" text-anchor="start" font-size="15" font-family="Consolas,monospace">#25C9CE</text>
+    <circle cx="147" cy="347" r="10" fill="#BABFCF" stroke="#E4EAF1"/>
+    <text x="147" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#BABFCF</text>
+    <rect x="208" y="338" width="42" height="18" rx="4" fill="#25C9CE" stroke="#E4EAF1"/>
+    <text x="229" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#25C9CE</text>
+    <circle cx="311" cy="347" r="10" fill="#BABFCF" stroke="#E4EAF1"/>
+    <text x="311" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#BABFCF</text>
+    <circle cx="393" cy="347" r="10" fill="#A4AFCF" stroke="#E4EAF1"/>
+    <text x="393" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#A4AFCF</text>
+    <rect x="454" y="338" width="42" height="18" rx="4" fill="#69DADD" stroke="#E4EAF1"/>
+    <text x="475" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#69DADD</text>
+    <circle cx="557" cy="347" r="10" fill="#BAC3DE" stroke="#E4EAF1"/>
+    <text x="557" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#BAC3DE</text>
+    <circle cx="639" cy="347" r="10" fill="#00D0CA" stroke="#E4EAF1"/>
+    <text x="639" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00D0CA</text>
+    <rect x="700" y="338" width="42" height="18" rx="4" fill="#00EDED" stroke="#E4EAF1"/>
+    <text x="721" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00EDED</text>
+    <circle cx="803" cy="347" r="10" fill="#00F5ED" stroke="#E4EAF1"/>
+    <text x="803" y="373" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#00F5ED</text>
+    <path d="M12 386h825" stroke="#37465B"/>
+    <circle cx="25" cy="404" r="9" fill="#375BDB" stroke="#E4EAF1"/>
+    <text x="42" y="409" text-anchor="start" font-size="15">Blue</text>
+    <text x="15" y="430" text-anchor="start" font-size="15" font-family="Consolas,monospace">#375BDB</text>
+    <circle cx="147" cy="404" r="10" fill="#006EDF" stroke="#E4EAF1"/>
+    <text x="147" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#006EDF</text>
+    <rect x="208" y="395" width="42" height="18" rx="4" fill="#0098EE" stroke="#E4EAF1"/>
+    <text x="229" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#0098EE</text>
+    <circle cx="311" cy="404" r="10" fill="#6E9CF2" stroke="#E4EAF1"/>
+    <text x="311" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#6E9CF2</text>
+    <circle cx="393" cy="404" r="10" fill="#005FD9" stroke="#E4EAF1"/>
+    <text x="393" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#005FD9</text>
+    <rect x="454" y="395" width="42" height="18" rx="4" fill="#4E83F7" stroke="#E4EAF1"/>
+    <text x="475" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#4E83F7</text>
+    <circle cx="557" cy="404" r="10" fill="#1C81F5" stroke="#E4EAF1"/>
+    <text x="557" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#1C81F5</text>
+    <circle cx="639" cy="404" r="10" fill="#007B92" stroke="#E4EAF1"/>
+    <text x="639" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#007B92</text>
+    <rect x="700" y="395" width="42" height="18" rx="4" fill="#6487E1" stroke="#E4EAF1"/>
+    <text x="721" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#6487E1</text>
+    <circle cx="803" cy="404" r="10" fill="#149BA9" stroke="#E4EAF1"/>
+    <text x="803" y="430" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#149BA9</text>
+    <path d="M12 443h825" stroke="#37465B"/>
+    <circle cx="25" cy="461" r="9" fill="#8847C9" stroke="#E4EAF1"/>
+    <text x="42" y="466" text-anchor="start" font-size="15">Violet</text>
+    <text x="15" y="487" text-anchor="start" font-size="15" font-family="Consolas,monospace">#8847C9</text>
+    <circle cx="147" cy="461" r="10" fill="#0067CD" stroke="#E4EAF1"/>
+    <text x="147" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#0067CD</text>
+    <rect x="208" y="452" width="42" height="18" rx="4" fill="#EB35CC" stroke="#E4EAF1"/>
+    <text x="229" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#EB35CC</text>
+    <circle cx="311" cy="461" r="10" fill="#3977D0" stroke="#E4EAF1"/>
+    <text x="311" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#3977D0</text>
+    <circle cx="393" cy="461" r="10" fill="#1C68C6" stroke="#E4EAF1"/>
+    <text x="393" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#1C68C6</text>
+    <rect x="454" y="452" width="42" height="18" rx="4" fill="#ED66FF" stroke="#E4EAF1"/>
+    <text x="475" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#ED66FF</text>
+    <circle cx="557" cy="461" r="10" fill="#7BA5FB" stroke="#E4EAF1"/>
+    <text x="557" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#7BA5FB</text>
+    <circle cx="639" cy="461" r="10" fill="#7C6382" stroke="#E4EAF1"/>
+    <text x="639" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#7C6382</text>
+    <rect x="700" y="452" width="42" height="18" rx="4" fill="#CF51E1" stroke="#E4EAF1"/>
+    <text x="721" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#CF51E1</text>
+    <circle cx="803" cy="461" r="10" fill="#D26892" stroke="#E4EAF1"/>
+    <text x="803" y="487" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#D26892</text>
+    <path d="M12 500h825" stroke="#37465B"/>
+    <circle cx="25" cy="518" r="9" fill="#999999" stroke="#E4EAF1"/>
+    <text x="42" y="523" text-anchor="start" font-size="15">Gray</text>
+    <text x="15" y="544" text-anchor="start" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <circle cx="147" cy="518" r="10" fill="#999999" stroke="#E4EAF1"/>
+    <text x="147" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <rect x="208" y="509" width="42" height="18" rx="4" fill="#999999" stroke="#E4EAF1"/>
+    <text x="229" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <circle cx="311" cy="518" r="10" fill="#999999" stroke="#E4EAF1"/>
+    <text x="311" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <circle cx="393" cy="518" r="10" fill="#999999" stroke="#E4EAF1"/>
+    <text x="393" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <rect x="454" y="509" width="42" height="18" rx="4" fill="#999999" stroke="#E4EAF1"/>
+    <text x="475" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <circle cx="557" cy="518" r="10" fill="#999999" stroke="#E4EAF1"/>
+    <text x="557" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <circle cx="639" cy="518" r="10" fill="#999999" stroke="#E4EAF1"/>
+    <text x="639" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#999999</text>
+    <rect x="700" y="509" width="42" height="18" rx="4" fill="#9F9F9F" stroke="#E4EAF1"/>
+    <text x="721" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#9F9F9F</text>
+    <circle cx="803" cy="518" r="10" fill="#9F9F9F" stroke="#E4EAF1"/>
+    <text x="803" y="544" text-anchor="middle" font-size="15" font-family="Consolas,monospace">#9F9F9F</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="174" viewBox="0 0 800 174" role="img" aria-labelledby="title desc">
+  <title id="title">ChromaCues</title>
+  <desc id="desc">Protan is marked with a circle, Deutan with a triangle, and Tritan with a square.</desc>
+  <rect x="1" y="1" width="798" height="172" rx="24" fill="#101822" stroke="#34465C" stroke-width="2"/>
+  <rect x="48" y="28" width="270" height="118" rx="14" fill="#1A2838" stroke="#34465C" stroke-width="2"/>
+  <g stroke="#F3F7FD" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="94" cy="67" r="17" fill="#E66361"/>
+    <path d="M164 84L183 49L202 84Z" fill="#07A177"/>
+    <rect x="255" y="50" width="34" height="34" rx="3" fill="#D9711E"/>
+  </g>
+  <g fill="#F3F7FD" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+    <text x="94" y="119">Protan</text>
+    <text x="183" y="119">Deutan</text>
+    <text x="272" y="119">Tritan</text>
+  </g>
+  <text x="346" y="109" fill="#F3F7FD" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700">ChromaCues</text>
+</svg>

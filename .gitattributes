@@ -1,0 +1,4 @@
+* text=auto
+*.luau text eol=lf
+*.rbxm binary
+*.rbxlx text eol=lf
